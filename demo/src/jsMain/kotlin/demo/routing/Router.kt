@@ -5,7 +5,7 @@ import io.github.shijianjs.ktjs.oopreact.reactivity.OopReactState
 import web.events.Event
 import web.events.EventHandler
 import web.events.EventType
-import web.events.addEventListener
+import web.events.addEventHandler
 import web.window.window
 
 /**
@@ -40,7 +40,7 @@ class Router(
     init {
         // The graph lives for the whole application, so a listener outliving it is fine here; an
         // application that can rebuild its graph would register it through OopReactCleanup.
-        window.addEventListener(EventType<Event>("hashchange"), EventHandler { sync() })
+        window.addEventHandler(EventType<Event>("hashchange")) { sync() }
     }
 
     val current: Page
