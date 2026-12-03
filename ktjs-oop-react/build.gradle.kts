@@ -18,10 +18,10 @@ kotlin {
         useEsModules()
 
         compilerOptions {
-            // ES2015 is the first target whose output can express a real class, which both React
+            // ES2020 is the first target whose output can express a real class, which both React
             // class components (the error boundary) and prototype patching need.
-            // Kotlin/JS accepts es5/es2015 only (es2020 fails).
-            target = "es2015"
+            // Kotlin 2.5 accepts es5/ES2020/es2020; es2020 is the newest.
+            target = "es2020"
         }
 
         // Islands are rendered into a real DOM, so the tests run in Chromium (Playwright) instead of
@@ -56,8 +56,8 @@ kotlin {
 
             // Reactivity is MobX itself — no abstraction layer on top. The React binding is
             // `mobx-react-lite`'s `observer`, the same component the TypeScript original uses.
-            implementation(npm("mobx", npmVersions.getValue("mobx")))
-            implementation(npm("mobx-react-lite", npmVersions.getValue("mobx-react-lite")))
+            npm("mobx", npmVersions.getValue("mobx"))
+            npm("mobx-react-lite", npmVersions.getValue("mobx-react-lite"))
         }
         jsTest.dependencies {
             implementation(kotlin("test"))

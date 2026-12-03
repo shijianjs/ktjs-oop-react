@@ -49,8 +49,8 @@ kotlin {
             // The UI kit the demo is written against: the official wrapper for MUI. Emotion is its
             // styling engine — MUI declares it as a peer, so the npm versions come from package.json.
             implementation(libs.kotlin.mui.material)
-            implementation(npm("@emotion/react", npmVersions.getValue("@emotion/react")))
-            implementation(npm("@emotion/styled", npmVersions.getValue("@emotion/styled")))
+            npm("@emotion/react", npmVersions.getValue("@emotion/react"))
+            npm("@emotion/styled", npmVersions.getValue("@emotion/styled"))
         }
 
         jvmTest.dependencies {
