@@ -4,13 +4,14 @@ description: oop-react 的模型在 Kotlin/JS 上的移植 —— 状态与行�
 hide_table_of_contents: true
 ---
 
-import logo from '@site/static/img/ktjs-oop-react-logo.png';
+import useBaseUrl from '@docusaurus/useBaseUrl';
 
 {/* `<ktjs-…>` 分区来自 ktjs-docusaurus 的工具箱：Gradle 插件把它的 bundle 放到 `static/ktjs-client/`，
     `ClientModule.kt` 在页面 hydrate 之后加载它。`href` 写成相对路径，两种 locale 前缀下都能用；
-    `logo` 用 import 取，这样 URL 会带上本站实际的 `baseUrl`。 */}
+    `logo` 用 `useBaseUrl` 取，这样 URL 会带上本站实际的 `baseUrl`
+    （这个 SVG 不能 import：本站启用了 SVGR，拿到的是 React 组件）。 */}
 
-<ktjs-hero logo-src={logo} title="ktjs-oop-react" tagline="状态与行为待在一个普通类里 —— 只有标了注解的方法重渲染">
+<ktjs-hero logo-src={useBaseUrl('/img/ktjs-oop-react-logo.svg')} title="ktjs-oop-react" tagline="状态与行为待在一个普通类里 —— 只有标了注解的方法重渲染">
 
 <ktjs-action kind="primary" href="intro">开始阅读</ktjs-action>
 
