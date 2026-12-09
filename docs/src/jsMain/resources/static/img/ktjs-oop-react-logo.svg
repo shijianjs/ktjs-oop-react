@@ -1,816 +1,612 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 1024 1024" version="1.1" id="svg108" xmlns:svg="http://www.w3.org/2000/svg" role="img" aria-label="ktjs-oop-react logo">
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 1024 1024" version="1.1" id="svg87" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:svg="http://www.w3.org/2000/svg" role="img" aria-label="ktjs-oop-react logo">
   <title>ktjs-oop-react logo</title>
   <defs
-     id="defs57">
+     id="defs33">
     <linearGradient
-       id="rear"
-       x1="0"
-       y1="0"
-       x2="1"
-       y2="1">
+       id="ribbonLight"
+       x1="76"
+       y1="736"
+       x2="367"
+       y2="835"
+       gradientUnits="userSpaceOnUse">
       <stop
-         stop-color="#00e8ff"
+         stop-color="#a17aff"
          id="stop1" />
       <stop
-         offset=".38"
-         stop-color="#00b8ff"
+         offset=".45"
+         stop-color="#13b4e8"
          id="stop2" />
       <stop
          offset="1"
-         stop-color="#0038ed"
+         stop-color="#00c9e9"
          id="stop3" />
     </linearGradient>
     <linearGradient
-       id="side"
-       x1="0"
-       y1="0"
-       x2="1"
-       y2="0">
+       id="ribbonEdge"
+       x1="72"
+       y1="734"
+       x2="368"
+       y2="822"
+       gradientUnits="userSpaceOnUse">
       <stop
-         stop-color="#00f5ff"
+         stop-color="#00b8e2"
          id="stop4" />
       <stop
-         offset=".5"
-         stop-color="#00baff"
-         id="stop5" />
-      <stop
          offset="1"
-         stop-color="#0035e9"
-         id="stop6" />
+         stop-color="#00c9e9"
+         id="stop5" />
     </linearGradient>
     <linearGradient
-       id="lower"
-       x1="0"
-       y1="0"
-       x2="1"
-       y2="1">
+       id="folderBack"
+       x1="102"
+       y1="316"
+       x2="386"
+       y2="316"
+       gradientUnits="userSpaceOnUse">
       <stop
-         stop-color="#003be9"
+         stop-color="#00bce3"
+         id="stop6" />
+      <stop
+         offset="1"
+         stop-color="#1b9ff5"
          id="stop7" />
+    </linearGradient>
+    <linearGradient
+       id="folderFace"
+       x1="171"
+       y1="660"
+       x2="575"
+       y2="660"
+       gradientUnits="userSpaceOnUse">
       <stop
-         offset=".45"
-         stop-color="#00e8ff"
+         stop-color="#2934d8"
          id="stop8" />
       <stop
          offset="1"
-         stop-color="#00b7ff"
+         stop-color="#00c8e9"
          id="stop9" />
     </linearGradient>
     <linearGradient
-       id="frame"
-       x1="0"
-       y1="0"
-       x2="0"
-       y2="1">
+       id="folderLip"
+       x1="379"
+       y1="205"
+       x2="879"
+       y2="205"
+       gradientUnits="userSpaceOnUse">
       <stop
-         stop-color="#0061ff"
+         stop-color="#2540d4"
          id="stop10" />
       <stop
-         offset=".18"
-         stop-color="#00d4ff"
+         offset="1"
+         stop-color="#1b68e5"
          id="stop11" />
+    </linearGradient>
+    <linearGradient
+       id="checkEdge"
+       x1="70"
+       y1="653"
+       x2="680"
+       y2="139"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="#5015c4"
+         id="stop12" />
+      <stop
+         offset=".45"
+         stop-color="#6d16c5"
+         id="stop13" />
       <stop
          offset="1"
-         stop-color="#0039e9"
-         id="stop12" />
+         stop-color="#ffd500"
+         id="stop14" />
+    </linearGradient>
+    <linearGradient
+       id="checkFace"
+       x1="145"
+       y1="736"
+       x2="561"
+       y2="196"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="#4114c4"
+         id="stop15" />
+      <stop
+         offset=".3"
+         stop-color="#b444df"
+         id="stop16" />
+      <stop
+         offset=".67"
+         stop-color="#f44bb0"
+         id="stop17" />
+      <stop
+         offset="1"
+         stop-color="#ffd000"
+         id="stop18" />
+    </linearGradient>
+    <linearGradient
+       id="checkGlow"
+       x1="205.74257"
+       y1="193.44554"
+       x2="656"
+       y2="227"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="#fb43c1"
+         stop-opacity="0"
+         id="stop19" />
+      <stop
+         offset=".65"
+         stop-color="#ffc52b"
+         stop-opacity="0"
+         id="stop20" />
+      <stop
+         offset="1"
+         stop-color="#ffd000"
+         stop-opacity=".65"
+         id="stop21" />
     </linearGradient>
     <linearGradient
        id="paper"
-       x1="0"
-       y1="0"
-       x2="1"
-       y2="1">
+       x1="464"
+       y1="531"
+       x2="920"
+       y2="531"
+       gradientUnits="userSpaceOnUse">
       <stop
-         stop-color="#e3e5ff"
-         id="stop13" />
-      <stop
-         offset=".6"
-         stop-color="#fafaff"
-         id="stop14" />
-      <stop
-         offset="1"
-         stop-color="#b8d7ff"
-         id="stop15" />
-    </linearGradient>
-    <linearGradient
-       id="ribbon"
-       gradientUnits="userSpaceOnUse"
-       x1="58.613861"
-       y1="753.98022"
-       x2="504"
-       y2="96">
-      <stop
-         stop-color="#6a00ff"
-         id="stop16" />
-      <stop
-         offset=".23"
-         stop-color="#b02aff"
-         id="stop17" />
-      <stop
-         offset=".49"
-         stop-color="#ed4cde"
-         id="stop18" />
-      <stop
-         offset=".73"
-         stop-color="#ff8b6d"
-         id="stop19" />
-      <stop
-         offset="1"
-         stop-color="#fff000"
-         id="stop20" />
-    </linearGradient>
-    <linearGradient
-       id="ribbonEdge"
-       gradientUnits="userSpaceOnUse"
-       x1="104"
-       y1="768"
-       x2="648"
-       y2="132">
-      <stop
-         stop-color="#f600ff"
-         id="stop21" />
-      <stop
-         offset=".42"
-         stop-color="#ff35da"
+         stop-color="#e0e0e8"
          id="stop22" />
       <stop
          offset="1"
-         stop-color="#ffb500"
+         stop-color="#fafafa"
          id="stop23" />
     </linearGradient>
     <linearGradient
-       id="gold"
-       x1="0"
-       y1="0"
-       x2="1"
-       y2="1">
+       id="checkPanel"
+       x1="759"
+       y1="400"
+       x2="888"
+       y2="400"
+       gradientUnits="userSpaceOnUse">
       <stop
-         stop-color="#fff96b"
+         stop-color="#d4d6e8"
          id="stop24" />
       <stop
          offset="1"
-         stop-color="#ffc500"
+         stop-color="#f5f5f7"
          id="stop25" />
     </linearGradient>
     <linearGradient
-       id="cubeTop"
-       x1="0"
-       y1="0"
-       x2="1"
-       y2="1">
+       id="ringBody"
+       x1="546"
+       y1="696"
+       x2="965"
+       y2="696"
+       gradientUnits="userSpaceOnUse">
       <stop
-         stop-color="#ffb8ff"
+         stop-color="#00c7e9"
          id="stop26" />
       <stop
          offset="1"
-         stop-color="#d34dff"
+         stop-color="#00dce7"
          id="stop27" />
     </linearGradient>
     <linearGradient
-       id="cubeLeft"
-       x1="0"
-       y1="0"
-       x2="1"
-       y2="0">
+       id="atomBody"
+       x1="584"
+       y1="539"
+       x2="627"
+       y2="539"
+       gradientUnits="userSpaceOnUse">
       <stop
-         stop-color="#d95aff"
+         stop-color="#6e1bda"
          id="stop28" />
       <stop
          offset="1"
-         stop-color="#a927f9"
+         stop-color="#8b0bdd"
          id="stop29" />
     </linearGradient>
     <linearGradient
-       id="cubeRight"
-       x1="0"
-       y1="0"
-       x2="1"
-       y2="1">
+       id="atomTip"
+       x1="813"
+       y1="373"
+       x2="845"
+       y2="448"
+       gradientUnits="userSpaceOnUse">
       <stop
-         stop-color="#007dff"
+         stop-color="#0088ff"
          id="stop30" />
       <stop
          offset="1"
-         stop-color="#0026e8"
+         stop-color="#0875f2"
          id="stop31" />
     </linearGradient>
     <linearGradient
-       id="cubeBlue"
-       x1="0"
-       y1="0"
-       x2="1"
-       y2="1">
+       id="arrowEdge"
+       x1="873"
+       y1="518"
+       x2="957"
+       y2="518"
+       gradientUnits="userSpaceOnUse">
       <stop
-         stop-color="#00eaff"
+         stop-color="#3d58a1"
          id="stop32" />
       <stop
          offset="1"
-         stop-color="#0064ed"
+         stop-color="#204c9a"
          id="stop33" />
     </linearGradient>
-    <linearGradient
-       id="orbit"
-       x1="0"
-       y1="0"
-       x2="0"
-       y2="1">
-      <stop
-         stop-color="#a0ffff"
-         id="stop34" />
-      <stop
-         offset=".3"
-         stop-color="#00faff"
-         id="stop35" />
-      <stop
-         offset=".7"
-         stop-color="#00d8ff"
-         id="stop36" />
-      <stop
-         offset="1"
-         stop-color="#0084ff"
-         id="stop37" />
-    </linearGradient>
-    <radialGradient
-       id="orb"
-       cx=".32"
-       cy=".25"
-       r=".8">
-      <stop
-         stop-color="#b3ffff"
-         id="stop38" />
-      <stop
-         offset=".28"
-         stop-color="#00f4ff"
-         id="stop39" />
-      <stop
-         offset=".7"
-         stop-color="#00b9ff"
-         id="stop40" />
-      <stop
-         offset="1"
-         stop-color="#0061f1"
-         id="stop41" />
-    </radialGradient>
-    <radialGradient
-       id="node"
-       cx=".28"
-       cy=".2"
-       r=".8">
-      <stop
-         stop-color="#d7ffff"
-         id="stop42" />
-      <stop
-         offset=".35"
-         stop-color="#00eaff"
-         id="stop43" />
-      <stop
-         offset="1"
-         stop-color="#0075ff"
-         id="stop44" />
-    </radialGradient>
-    <linearGradient
-       id="orbitArrow"
-       x1="0"
-       y1="0"
-       x2="1"
-       y2="1">
-      <stop
-         stop-color="#00ffff"
-         id="stop45" />
-      <stop
-         offset=".5"
-         stop-color="#00bfff"
-         id="stop46" />
-      <stop
-         offset="1"
-         stop-color="#0058ff"
-         id="stop47" />
-    </linearGradient>
-    <linearGradient
-       id="arrowEdge"
-       x1="0"
-       y1="0"
-       x2="1"
-       y2="1">
-      <stop
-         stop-color="#00faff"
-         id="stop48" />
-      <stop
-         offset="1"
-         stop-color="#0038e9"
-         id="stop49" />
-    </linearGradient>
-    <linearGradient
-       id="orange"
-       x1="0"
-       y1="0"
-       x2="1"
-       y2="1">
-      <stop
-         stop-color="#ffd000"
-         id="stop50" />
-      <stop
-         offset="1"
-         stop-color="#ff8a00"
-         id="stop51" />
-    </linearGradient>
-    <linearGradient
-       id="blue"
-       x1="0"
-       y1="0"
-       x2="1"
-       y2="1">
-      <stop
-         stop-color="#00caff"
-         id="stop52" />
-      <stop
-         offset="1"
-         stop-color="#0042e9"
-         id="stop53" />
-    </linearGradient>
-    <filter
-       id="shadow"
-       x="-30%"
-       y="-30%"
-       width="160%"
-       height="170%">
-      <feGaussianBlur
-         stdDeviation="8"
-         id="feGaussianBlur53" />
-    </filter>
-    <filter
-       id="soft"
-       x="-0.052173913"
-       y="-0.04"
-       width="1.1043478"
-       height="1.08">
-      <feGaussianBlur
-         stdDeviation="2"
-         id="feGaussianBlur54" />
-    </filter>
     <path
-       id="panel"
-       d="M496 268H912Q952 268 952 312V720Q952 760 912 760H496Z" />
+       id="checkMark"
+       d="M586 399 606 387Q607 386 609 387L625 396Q627 397 627 400L627 423Q627 426 625 427L608 436Q606 437 604 436L587 427Q585 426 585 423L585 402Q585 400 586 399Z" />
     <path
-       id="upperOrbit"
-       d="M984 660C928 608 776 616 664 652 576 680 544 716 572 748 604 792 752 796 860 760 956 728 1008 692 984 660Z" />
+       id="listArrow"
+       d="M547 340Q546 338 548 340L561 349Q564 351 561 353L548 362Q546 364 546 361L546 342Q546 340 547 340Z" />
     <path
-       id="leftOrbit"
-       d="M680 532C620 556 632 656 688 756 744 852 816 904 868 876 932 844 904 748 852 652 796 552 728 508 680 532Z" />
+       id="listBar"
+       d="M654 341 699 341C712 341 712 361 699 361L654 361C642 361 642 341 654 341Z" />
     <path
-       id="rightOrbit"
-       d="M916 540C868 496 796 548 732 636 664 728 620 840 660 876 708 920 784 864 848 768 916 664 952 568 916 540Z" />
-    <path
-       id="frontOrbit"
-       d="M900 564C864 524 796 592 740 676 684 760 644 860 664 880 696 916 768 852 828 764 888 676 928 596 900 564Z" />
-    <g
-       id="smallCube">
-      <path
-         d="M0 16 24 0 48 16 24 32Z"
-         fill="url(#cubeTop)"
-         id="path54" />
-      <path
-         d="M0 16 24 32V60L0 44Z"
-         fill="url(#cubeLeft)"
-         id="path55" />
-      <path
-         d="M24 32 48 16V44L24 60Z"
-         fill="url(#cubeRight)"
-         id="path56" />
-    </g>
-    <g
-       id="nodePair">
-      <circle
-         cx="0"
-         cy="0"
-         r="12"
-         fill="url(#node)"
-         id="circle56" />
-      <path
-         d="M-4-8 4 8"
-         stroke="#fff"
-         opacity=".65"
-         stroke-width="4"
-         id="path57" />
-    </g>
+       id="atomLobe"
+       d="M808 386 823 377Q824 376 826 377L851 389Q857 391 857 397L857 427Q857 431 853 433L825 448Q823 450 821 448L793 433Q788 431 788 426L788 397Q788 391 793 389Z" />
+    <linearGradient
+       xlink:href="#ringBody"
+       id="linearGradient87"
+       gradientUnits="userSpaceOnUse"
+       x1="546"
+       y1="696"
+       x2="965"
+       y2="696" />
   </defs>
   <g
-     id="rear-ribbon">
+     id="orbital-ribbon">
     <path
-       d="M684 100C732 76 792 92 828 136 844 156 856 176 860 200L828 208C816 160 768 112 712 108Z"
-       fill="#00c6ff"
-       id="path58" />
+       fill="url(#ribbonLight)"
+       d="M91 714C74 736 68 759 74 785 81 824 111 850 153 862 217 880 294 857 375 820L361 802C292 834 222 852 165 838 124 829 98 809 89 782 81 759 88 739 102 727Z"
+       id="path33" />
     <path
-       d="M696 96C760 88 820 132 844 180"
-       fill="none"
-       stroke="#008aff"
-       stroke-width="8"
-       id="path59" />
-    <path
-       d="M60 720C24 772 28 828 76 860 132 896 220 880 308 844L340 820C256 848 168 856 116 832 68 812 48 776 60 720Z"
        fill="url(#ribbonEdge)"
-       id="path60" />
-    <path
-       d="M64 760C68 812 116 848 180 848 228 848 272 836 308 824"
-       fill="none"
-       stroke="#fff"
-       stroke-width="16"
-       id="path61" />
+       d="M263 837C299 831 332 819 361 802L375 820C338 839 303 853 267 861Z"
+       id="path34" />
   </g>
   <g
-     id="rear-document">
+     id="floating-top-symbols">
     <path
-       d="M 76,520 V 272 c 0,-88 76,-156 176,-156 80,-4 124,32 124,104 V 476 L 292.63366,768 H 156 c -48,0 -80,-28 -80,-72 z"
-       fill="url(#rear)"
-       stroke="#006cff"
-       stroke-width="12"
-       id="path62" />
+       fill="#b66bfa"
+       d="M801 121 838 99 876 120 838 141Z"
+       id="path35" />
     <path
-       d="M92 504V272C92 196 156 132 244 128 312 124 356 152 360 212"
-       fill="none"
-       stroke="#a1ffff"
-       stroke-width="8"
-       id="path63" />
+       fill="#8b1de1"
+       d="M801 121 838 141 876 120 877 157 838 180 801 158Z"
+       id="path36" />
     <path
-       d="M84 276V516"
-       stroke="#00eaff"
-       stroke-width="8"
+       fill="#ff6354"
+       d="M778 247C778 260 768 271 755 271 742 271 732 260 732 247 732 235 742 224 755 224 768 224 778 235 778 247Z"
+       id="path37" />
+    <path
+       fill="#ffd000"
+       d="M838 247C838 260 828 271 815 271 802 271 792 260 792 247 792 235 802 224 815 224 828 224 838 235 838 247Z"
+       id="path38" />
+    <path
+       fill="#3dca4d"
+       d="M897 247C897 260 887 271 874 271 862 271 852 260 852 247 852 235 862 224 874 224 887 224 897 235 897 247Z"
+       id="path39" />
+  </g>
+  <g
+     id="folder-back-and-handle">
+    <path
+       fill="url(#folderBack)"
+       d="M 102,534 V 270 c 0,-55 31,-86 74,-108 22,-11 43,-15 70,-15 l 53,-1 c 47,-2 81,23 85,65 v 34 l 37,-41 c 17,-1 33,-1 49,-1 l 392,-6 c 45,-2 73,28 73,72 V 669 L 390,802 209,801 C 142,801 102,719.77228 102,666.77228 Z"
+       id="path40" />
+    <path
+       fill="url(#folderLip)"
+       d="M384 204 430 203 864 197C907 195 935 225 935 269L935 664 919 669 919 332C919 308 901 291 877 291L510 291 384 243Z"
+       id="path41" />
+    <path
+       fill="#00b6e6"
+       opacity=".45"
+       d="M102 530 102 270C102 226 122 197 151 178 129 199 116 223 116 261L116 518Z"
+       id="path42" />
+    <path
+       fill="url(#folderFace)"
+       d="M512 291 875 291C901 291 919 308 919 333L919 673 511 673 382 544Z"
+       id="path43" />
+  </g>
+  <g
+     id="checklist-sheet">
+    <path
+       fill="url(#paper)"
+       d="M509 291 874 291C901 291 919 308 919 333L919 671 510 671Z"
+       id="path44" />
+    <path
+       fill="#d2d3e1"
+       opacity=".5"
+       d="M509 291 509 661 384 542Z"
+       id="path45" />
+    <path
+       fill="#d0d2e4"
+       opacity=".55"
+       d="M919 519 934 527 934 667 919 671Z"
+       id="path46" />
+  </g>
+  <g
+     id="checklist-markers">
+    <g
+       fill="#7c8fc1"
+       id="g50">
+      <use
+         href="#listArrow"
+         id="use46" />
+      <use
+         href="#listArrow"
+         transform="translate(0 55)"
+         id="use47" />
+      <use
+         href="#listArrow"
+         transform="translate(0 110)"
+         id="use48" />
+      <use
+         href="#listArrow"
+         transform="translate(0 175)"
+         id="use49" />
+      <use
+         href="#listArrow"
+         transform="translate(0 230)"
+         id="use50" />
+    </g>
+    <g
+       fill="#8192c4"
+       id="g55">
+      <use
+         href="#listBar"
+         id="use51" />
+      <use
+         href="#listBar"
+         transform="translate(0 55)"
+         id="use52" />
+      <use
+         href="#listBar"
+         transform="translate(0 110)"
+         id="use53" />
+      <use
+         href="#listBar"
+         transform="translate(0 175)"
+         id="use54" />
+      <use
+         href="#listBar"
+         transform="translate(0 230)"
+         id="use55" />
+    </g>
+  </g>
+  <g
+     id="checklist-details">
+    <path
+       fill="#0c84f2"
+       d="M585 330C590 326 598 327 602 332Q604 335 609 335L619 335Q627 335 627 342L627 363Q627 370 620 370L589 370Q581 370 581 363L581 339Q581 333 585 330Z"
+       id="path55" />
+    <g
+       fill="url(#atomBody)"
+       id="g58">
+      <use
+         href="#checkMark"
+         id="use56" />
+      <use
+         href="#checkMark"
+         transform="translate(0 69)"
+         id="use57" />
+      <use
+         href="#checkMark"
+         transform="translate(0 139)"
+         id="use58" />
+    </g>
+    <g
+       fill="#8a2bd7"
+       id="g60">
+      <path
+         d="M606 387 625 397 627 400 627 423Q627 426 624 427L607 436 603 435 586 426Q584 425 584 422L584 401Q584 399 586 398Z"
+         id="path58" />
+      <path
+         d="M606 456 625 466 627 469 627 492 608 502 603 500 586 491 585 465Z"
+         id="path59" />
+      <path
+         d="M606 525 625 535 627 538 627 560 608 571 603 569 586 560 585 535Z"
+         id="path60" />
+    </g>
+    <g
+       fill="#8192bf"
+       id="g63">
+      <path
+         d="M654 341 699 341C712 341 712 361 699 361L654 361C642 361 642 341 654 341Z"
+         id="path61" />
+      <path
+         d="M654 403 699 403C712 403 712 422 699 422L654 422C642 422 642 403 654 403Z"
+         id="path62" />
+      <path
+         d="M654 465 705 465C718 465 718 483 705 483L654 483C642 483 642 465 654 465Z"
+         id="path63" />
+    </g>
+  </g>
+  <g
+     id="checklist-frame">
+    <path
+       fill="#3a8df4"
+       fill-rule="evenodd"
+       d="M753 351 893 351 893 475 753 475ZM760 358 760 468 886 468 886 358Z"
        id="path64" />
-  </g>
-  <g
-     id="main-document">
     <path
-       d="M380 172H896Q964 172 964 244V736Q964 804 896 804H376Z"
-       fill="url(#frame)"
-       stroke="#0061ff"
-       stroke-width="12"
+       fill="#b5cdf9"
+       d="M760 359 766 359 766 457 880 457 880 459 760 459Z"
        id="path65" />
     <path
-       d="M396 184H892Q948 184 952 240V724"
-       fill="none"
-       stroke="#4ce5ff"
-       stroke-width="8"
+       fill="#287ff6"
+       d="M756 358 764 358 764 462 880 462 880 356 887 356 887 471 756 471Z"
        id="path66" />
-    <use
-       href="#panel"
-       fill="url(#paper)"
-       stroke="#8db5ff"
-       stroke-width="8"
-       id="use66" />
     <path
-       d="M500 276H908Q940 276 940 312V720"
-       fill="none"
-       stroke="#fff"
-       opacity=".8"
-       stroke-width="8"
+       fill="url(#checkPanel)"
+       d="M783 360 859 360C873 360 882 370 882 384L882 442C882 455 873 465 859 465L783 465C770 465 761 456 761 442L761 384C761 370 770 360 783 360Z"
        id="path67" />
     <path
-       d="M508 288V724"
-       stroke="#a9b8e9"
-       opacity=".6"
-       stroke-width="8"
+       fill="#d2d4e3"
+       d="M764 380 764 442Q764 460 782 463L862 463 862 466 781 466Q763 464 763 446L763 380Z"
        id="path68" />
-    <g
-       id="document-list">
-      <path
-         d="M548 316 568 328 548 340Z"
-         fill="#8da2cf"
-         id="path69" />
-      <path
-         d="M548 384 568 396 548 408Z"
-         fill="#8da2cf"
-         id="path70" />
-      <path
-         d="M548 448 568 460 548 472Z"
-         fill="#8da2cf"
-         id="path71" />
-      <path
-         d="M548 516 568 528 548 540Z"
-         fill="#8da2cf"
-         id="path72" />
-      <use
-         href="#nodePair"
-         transform="translate(608 332)"
-         id="use72" />
-      <use
-         href="#nodePair"
-         transform="translate(608 392)"
-         id="use73" />
-      <use
-         href="#nodePair"
-         transform="translate(608 460)"
-         id="use74" />
-      <use
-         href="#nodePair"
-         transform="translate(608 528)"
-         id="use75" />
-      <g
-         fill="#9daed3"
-         id="g77">
-        <rect
-           x="656"
-           y="324"
-           width="68"
-           height="20"
-           rx="8"
-           id="rect75" />
-        <rect
-           x="656"
-           y="388"
-           width="68"
-           height="20"
-           rx="8"
-           id="rect76" />
-        <rect
-           x="656"
-           y="452"
-           width="76"
-           height="20"
-           rx="8"
-           id="rect77" />
-      </g>
-    </g>
-    <g
-       id="document-diagram">
-      <path
-         d="M772 336H920V460H772Z"
-         fill="none"
-         stroke="#a4b8ed"
-         stroke-width="8"
-         id="path77" />
-      <path
-         d="M780 348H912V452H780Z"
-         fill="none"
-         stroke="#fff"
-         stroke-width="6"
-         id="path78" />
-      <path
-         d="M772 340V452M924 340V452"
-         stroke="#009aff"
-         stroke-width="12"
-         id="path79" />
-      <use
-         href="#nodePair"
-         transform="translate(772 336)"
-         id="use79" />
-      <use
-         href="#nodePair"
-         transform="translate(920 336)"
-         id="use80" />
-      <use
-         href="#nodePair"
-         transform="translate(772 456)"
-         id="use81" />
-      <path
-         d="M812 376 844 360 880 376 844 396Z"
-         fill="#00eaff"
-         id="path81" />
-      <path
-         d="M812 376 844 396V432L812 412Z"
-         fill="#00b5ff"
-         id="path82" />
-      <path
-         d="M844 396 880 376V412L844 432Z"
-         fill="url(#cubeBlue)"
-         id="path83" />
-    </g>
+    <path
+       fill="url(#atomTip)"
+       d="M754 342 758 342Q764 342 764 349L764 357Q764 365 757 365L749 365Q741 365 741 357L741 350Q741 342 747 342Z"
+       id="path69" />
+    <path
+       fill="url(#atomTip)"
+       d="M890 342 894 342Q901 342 901 349L901 357Q901 365 894 365L888 365Q881 365 881 357L881 350Q881 342 890 342Z"
+       id="path70" />
+    <path
+       fill="url(#atomBody)"
+       d="M750 458 757 458Q764 458 764 465L764 473Q764 481 757 481L750 481Q742 481 742 473L742 465Q742 458 750 458Z"
+       id="path71" />
   </g>
   <g
-     id="diagonal-fold">
+     id="folder-front">
     <path
-       d="M172 652 376 460 712 780Q740 808 704 844L660 880Q644 896 612 896H476Q432 896 400 864Z"
-       fill="url(#lower)"
-       stroke="#0049e9"
+       fill="url(#folderLip)"
+       d="M 377,459 613,695 V 815 H 377 L 194.86956,811.75362 C 153.86956,811.75362 143,785 142,748 c -1,-24 9,-43 33,-63 z"
+       id="path72" />
+    <path
+       fill="url(#folderFace)"
+       d="M394 476 605 684 605 810 380 810 212 651Z"
+       id="path73" />
+  </g>
+  <g
+     id="upload-symbol">
+    <path
+       fill="#3e5c9e"
+       d="M869 454C867 440 877 435 887 441L958 489C970 497 967 508 953 512L939 515 953 530C962 541 954 554 943 554 938 554 934 551 930 547L917 531 906 545C900 552 891 551 887 541Z"
+       id="path74" />
+    <path
+       fill="#f0f0f4"
+       d="M876 453C874 446 878 444 883 447L953 495Q957 498 951 500L934 503Q930 504 934 509L947 527C954 536 948 545 942 545 940 545 938 543 935 540L917 519 901 538Q895 545 893 537Z"
+       id="path75" />
+  </g>
+  <g
+     id="atom-orbits-back">
+    <ellipse
+       cx="760"
+       cy="700"
+       rx="198"
+       ry="83"
+       fill="none"
+       stroke="#1d6ff5"
+       stroke-width="17"
+       id="ellipse75" />
+    <ellipse
+       cx="760"
+       cy="700"
+       rx="198"
+       ry="83"
+       fill="none"
+       stroke="url(#ringBody)"
        stroke-width="16"
+       id="ellipse76" />
+  </g>
+  <g
+     id="atom-orbits-back-5"
+     transform="rotate(-49.790989,757.16977,688.01018)">
+    <ellipse
+       cx="760"
+       cy="700"
+       rx="198"
+       ry="83"
+       fill="none"
+       stroke="#1d6ff5"
+       stroke-width="17"
+       id="ellipse75-1" />
+    <ellipse
+       cx="760"
+       cy="700"
+       rx="198"
+       ry="83"
+       fill="none"
+       stroke="url(#ringBody)"
+       stroke-width="16"
+       id="ellipse76-7"
+       />
+  </g>
+  <g
+     id="atom-orbits-front">
+    <path
+       d="M649 539C614 565 643 664 699 753 755 841 824 901 866 860 906 820 877 721 821 632 767 544 694 514 649 539Z"
+       fill="none"
+       stroke="#14c9e8"
+       stroke-width="24"
+       id="path76" />
+    <path
+       d="M649 539C614 565 643 664 699 753 755 841 824 901 866 860 906 820 877 721 821 632 767 544 694 514 649 539Z"
+       fill="none"
+       stroke="#19e3e9"
+       stroke-width="18"
+       id="path77" />
+  </g>
+  <g
+     id="orbital-nodes">
+    <circle
+       cx="827"
+       cy="597"
+       r="16"
+       fill="#16c9e9"
+       id="circle77" />
+    <circle
+       cx="829"
+       cy="813"
+       r="16"
+       fill="#16c9e9"
+       id="circle78" />
+    <circle
+       cx="759"
+       cy="701"
+       r="41"
+       fill="#13b4ed"
+       id="circle79" />
+  </g>
+  <g
+     id="foreground-ribbon-edge">
+    <path
+       fill="url(#checkEdge)"
+       d="M102 517 496 144C511 128 524 122 547 122L635 122C659 121 675 132 684 147 695 166 688 184 674 199L166 783C137 773 111 754 94 732 80 714 72 694 72 671L72 601C72 566 82 541 102 517Z"
+       id="path79" />
+  </g>
+  <g
+     id="foreground-checkmark">
+    <path
+       fill="#f0f0f4"
+       d="M873 446C876 442 881 443 885 446L956 492C963 497 962 503 955 506L938 509 950 525C956 532 953 539 947 542 941 546 936 542 932 538L918 521 905 536C900 542 894 543 891 535L874 461C872 455 871 450 873 446Z"
+       id="path80" />
+    <path
+       fill="#d6d7e2"
+       d="M876 445C878 444 881 445 884 447L956 494Q960 498 956 501L938 504 932 504 946 525C952 532 949 536 945 538 941 540 938 537 934 533L917 517 901 533C897 538 894 537 892 532L875 460C873 453 873 448 876 445Z"
+       id="path81" />
+  </g>
+  <g
+     id="foreground-ribbon-face">
+    <path
+       fill="url(#checkFace)"
+       d="M98 520 496 144C511 128 524 122 547 122L635 122C659 121 675 132 684 147 695 166 685 182 671 197L163 778C135 767 111 749 94 727 81 709 76 691 76 668L76 602C76 568 81 541 98 520Z"
+       id="path82" />
+  </g>
+  <g
+     id="bottom-orbit-terminal">
+    <path
+       fill="#0d8fe9"
+       d="M911 787 934 774 956 787 957 816 934 831 911 817Z"
        id="path84" />
     <path
-       d="M188 656 376 476 692 784Q716 808 696 832"
-       fill="none"
-       stroke="#00eaff"
-       stroke-width="8"
+       fill="#0dcee6"
+       d="M911 787 934 774 956 787 956 815 934 831 911 817Z"
        id="path85" />
+  </g>
+  <g
+     id="bottom-orbit-node">
     <path
-       d="M184 664 404 864Q436 892 480 892H612"
-       fill="none"
-       stroke="#00baff"
-       stroke-width="8"
+       fill="#ffd000"
+       d="M251 842 288 821 326 843 327 885 288 904 251 883Z"
        id="path86" />
     <path
-       d="M380 480 692 788"
-       stroke="#0029c8"
-       opacity=".6"
-       stroke-width="8"
+       fill="#ffda00"
+       d="M251 842 288 821 326 843 326 882 288 903 251 883Z"
        id="path87" />
-  </g>
-  <g
-     id="diagonal-ribbon">
-    <path
-       d="M 68,524 484,116 c 16,-16 37.33333,-24 64,-24 h 104 c 52,0 72,44 36,80 L 136,712 C 104,748 44,760 36,700 l -4,-96 c 0,-32 8,-60 36,-80 z"
-       fill="url(#ribbon)"
-       stroke="#e400ff"
-       stroke-width="10"
-       id="path88"
-       />
-    <path
-       d="M68 524 488 116Q512 92 552 92H652C688 92 708 116 696 144"
-       fill="none"
-       stroke="#fff"
-       stroke-width="8"
-       id="path89" />
-    <path
-       d="m 68,532 c -24,20 -28,48 -28,80 l 4,80"
-       fill="none"
-       stroke="#ffa0ff"
-       stroke-width="10"
-       id="path90" />
-  </g>
-  <g
-     id="floating-cubes">
-    <use
-       href="#smallCube"
-       transform="translate(836 68) scale(1.7)"
-       id="use91" />
-    <use
-       href="#smallCube"
-       transform="translate(236 836) scale(1.7)"
-       id="use92" />
-    <use
-       href="#smallCube"
-       transform="translate(948 784) scale(.95)"
-       id="use93" />
-    <g
-       id="blue-cube">
-      <path
-         d="M796 380 844 356 884 380 840 404Z"
-         fill="#00e5ff"
-         id="path93" />
-      <path
-         d="M796 380 840 404V444L796 420Z"
-         fill="#00baff"
-         id="path94" />
-      <path
-         d="M840 404 884 380V420L840 444Z"
-         fill="url(#cubeBlue)"
-         id="path95" />
-      <path
-         d="M800 384 836 404"
-         stroke="#6effff"
-         opacity=".6"
-         stroke-width="4"
-         id="path96" />
-    </g>
-  </g>
-  <g
-     id="upper-floating-orb">
-    <circle
-       cx="776"
-       cy="224"
-       r="25"
-       fill="#ff4b00"
-       id="circle96" />
-    <circle
-       cx="842"
-       cy="224"
-       r="24"
-       fill="url(#gold)"
-       id="circle97" />
-    <circle
-       cx="904"
-       cy="224"
-       r="24"
-       fill="url(#orb)"
-       id="circle98" />
-    <path
-       d="M760 212Q768 204 776 208"
-       fill="none"
-       stroke="#fff"
-       stroke-linecap="round"
-       opacity=".65"
-       stroke-width="5"
-       id="path98" />
-    <path
-       d="M828 212Q836 204 844 208"
-       fill="none"
-       stroke="#fff"
-       stroke-linecap="round"
-       opacity=".65"
-       stroke-width="5"
-       id="path99" />
-  </g>
-  <g
-     id="atom-symbol">
-    <g
-       id="horizontal-orbit">
-      <use
-         href="#upperOrbit"
-         fill="none"
-         stroke="#0034e9"
-         stroke-width="48"
-         id="use99" />
-      <use
-         href="#upperOrbit"
-         fill="none"
-         stroke="url(#orbitArrow)"
-         stroke-width="28"
-         id="use100" />
-      <path
-         d="M572 708C604 656 720 620 832 628 908 632 960 652 980 680"
-         fill="none"
-         stroke="#7bffff"
-         opacity=".8"
-         stroke-width="6"
-         id="path100" />
-    </g>
-    <g
-       id="lower-orbit">
-      <use
-         href="#leftOrbit"
-         fill="none"
-         stroke="#0029e8"
-         stroke-width="52"
-         id="use101" />
-      <use
-         href="#leftOrbit"
-         fill="none"
-         stroke="url(#orbit)"
-         stroke-width="32"
-         id="use102" />
-      <path
-         d="M684 540C640 568 656 656 704 740 756 832 820 884 860 864"
-         fill="none"
-         stroke="#a1ffff"
-         opacity=".85"
-         stroke-width="6"
-         id="path102" />
-    </g>
-    <g
-       id="right-orbit">
-      <use
-         href="#rightOrbit"
-         fill="none"
-         stroke="#0035eb"
-         stroke-width="48"
-         id="use103" />
-      <use
-         href="#rightOrbit"
-         fill="none"
-         stroke="url(#orbit)"
-         stroke-width="28"
-         id="use104" />
-      <path
-         d="M912 560C860 540 792 620 736 704 684 784 648 860 672 876"
-         fill="none"
-         stroke="#a1ffff"
-         opacity=".85"
-         stroke-width="6"
-         id="path104" />
-    </g>
-    <g
-       id="orbit-core">
-      <circle
-         cx="776"
-         cy="708"
-         r="52"
-         fill="#0079ff"
-         opacity=".6"
-         id="circle104" />
-      <circle
-         cx="776"
-         cy="704"
-         r="48"
-         fill="url(#orb)"
-         id="circle105" />
-      <path
-         d="M740 692C744 672 764 660 784 664"
-         fill="none"
-         stroke="#7bffff"
-         stroke-linecap="round"
-         opacity=".7"
-         stroke-width="6"
-         id="path105" />
-    </g>
-  </g>
-  <g
-     id="pointer">
-    <path
-       d="M904 432 996 488 952 500 980 536 952 552 928 512 912 536Z"
-       fill="#0034c8"
-       opacity=".3"
-       filter="url(#soft)"
-       transform="translate(4 8)"
-       id="path106" />
-    <path
-       d="M900 428 992 484 948 496 976 532 952 548 924 508 908 532Z"
-       fill="#fff"
-       stroke="#0034b2"
-       stroke-linejoin="round"
-       stroke-width="9"
-       id="path107" />
-    <path
-       d="M908 440 976 480"
-       fill="none"
-       stroke="#c5f5ff"
-       stroke-width="5"
-       id="path108" />
   </g>
 </svg>
