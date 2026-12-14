@@ -37,7 +37,7 @@ hutool = "5.8.48"
 # kit and its consumers are changed together. `ktjs-docusaurus` is the docs wrapper,
 # `ktjs-docusaurus-kit` the toolbox whose home sections the landing page uses.
 ktjs-docusaurus = "3.10.2-kt.3"
-ktjs-docusaurus-kit = "0.1.2"
+ktjs-docusaurus-kit = "0.1.3"
 
 # ktjs-docusaurus's Gradle plugin: its own `-kt.N` revision.
 ktjs-docusaurus-gradle-plugin = "3.10.2-kt.1"
@@ -73,7 +73,7 @@ ktjs-docusaurus = { module = "io.github.shijianjs:ktjs-docusaurus", version.ref 
 ktjs-docusaurus-kit = { module = "io.github.shijianjs:ktjs-docusaurus-kit", version.ref = "ktjs-docusaurus-kit" }
 # The kit's browser half is a klib resource, not a type anyone compiles against:
 # resolved with `@klib` from the `-js` coordinate, which the catalog cannot express.
-ktjs-docusaurus-kit-js = { module = "io.github.shijianjs:ktjs-docusaurus-kit", version.ref = "ktjs-docusaurus-kit" }
+ktjs-docusaurus-kit-js = { module = "io.github.shijianjs:ktjs-docusaurus-kit-js", version.ref = "ktjs-docusaurus-kit" }
 
 [plugins]
 # The Kotlin Gradle plugin is declared once, in the root build (`apply false`). Modules apply
