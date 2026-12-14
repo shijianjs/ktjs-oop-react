@@ -1,5 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 1024 1024" version="1.1" id="svg66" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:svg="http://www.w3.org/2000/svg" role="img" aria-label="ktjs-oop-react logo">
-  <title>ktjs-oop-react logo</title>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1024"
+   height="1024"
+   viewBox="0 0 1024 1024"
+   version="1.1"
+   id="svg66"
+   sodipodi:docname="oop-react-logo-flat.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview66"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="true"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.39453125"
+     inkscape:cx="-62.09901"
+     inkscape:cy="299.08911"
+     inkscape:window-width="1920"
+     inkscape:window-height="1010"
+     inkscape:window-x="1913"
+     inkscape:window-y="-6"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="orbit-nodes" />
   <defs
      id="defs29">
     <linearGradient
@@ -195,6 +225,7 @@
        fill-rule="evenodd"
        d="M512 19C654 19 773 239 773 512 773 785 654 1005 512 1005 370 1005 251 785 251 512 251 239 370 19 512 19ZM512 83C400 83 315 282 315 512 315 742 400 931 512 931 624 931 711 742 711 512 711 282 624 83 512 83Z" />
     <linearGradient
+       inkscape:collect="always"
        xlink:href="#orbit-inner"
        id="linearGradient66"
        gradientUnits="userSpaceOnUse"
@@ -203,6 +234,7 @@
        x2="864"
        y2="512" />
     <linearGradient
+       inkscape:collect="always"
        xlink:href="#orbit-bottom"
        id="linearGradient67"
        gradientUnits="userSpaceOnUse"
@@ -211,6 +243,7 @@
        x2="277.96384"
        y2="1048.2511" />
     <linearGradient
+       inkscape:collect="always"
        xlink:href="#orbit-inner"
        id="linearGradient66-7"
        gradientUnits="userSpaceOnUse"
@@ -219,6 +252,7 @@
        x2="864"
        y2="512" />
     <linearGradient
+       inkscape:collect="always"
        xlink:href="#orbit-bottom"
        id="linearGradient67-2"
        gradientUnits="userSpaceOnUse"
@@ -227,6 +261,7 @@
        x2="-97.645805"
        y2="655.57202" />
     <linearGradient
+       inkscape:collect="always"
        xlink:href="#orbit-bottom"
        id="linearGradient68"
        gradientUnits="userSpaceOnUse"
@@ -270,7 +305,7 @@
        fill-rule="evenodd"
        d="M512 19C654 19 773 239 773 512 773 785 654 1005 512 1005 370 1005 251 785 251 512 251 239 370 19 512 19ZM512 83C400 83 315 282 315 512 315 742 400 931 512 931 624 931 711 742 711 512 711 282 624 83 512 83Z"
        id="path34"
-       />
+       style="fill:url(#linearGradient68)" />
   </g>
   <g
      id="descending-orbit-5"
@@ -280,13 +315,13 @@
        fill-rule="evenodd"
        d="m 512,19 c 142,0 261,220 261,493 0,273 -119,493 -261,493 C 370,1005 251,785 251,512 251,239 370,19 512,19 Z m 0,64 C 400,83 315,282 315,512 315,742 400,931 512,931 624,931 711,742 711,512 711,282 624,83 512,83 Z"
        id="path33-5"
-       />
+       style="fill:url(#linearGradient66)" />
     <path
        fill="url(#orbit-bottom)"
        fill-rule="evenodd"
        d="m 512,19 c 142,0 261,220 261,493 0,273 -119,493 -261,493 C 370,1005 251,785 251,512 251,239 370,19 512,19 Z m 0,64 C 400,83 315,282 315,512 315,742 400,931 512,931 624,931 711,742 711,512 711,282 624,83 512,83 Z"
        id="path34-1"
-       />
+       style="fill:url(#linearGradient67)" />
   </g>
   <g
      id="descending-orbit-5-2"
@@ -296,13 +331,13 @@
        fill-rule="evenodd"
        d="m 512,19 c 142,0 261,220 261,493 0,273 -119,493 -261,493 C 370,1005 251,785 251,512 251,239 370,19 512,19 Z m 0,64 C 400,83 315,282 315,512 315,742 400,931 512,931 624,931 711,742 711,512 711,282 624,83 512,83 Z"
        id="path33-5-3"
-       />
+       style="fill:url(#linearGradient66-7)" />
     <path
        fill="url(#orbit-bottom)"
        fill-rule="evenodd"
        d="m 512,19 c 142,0 261,220 261,493 0,273 -119,493 -261,493 C 370,1005 251,785 251,512 251,239 370,19 512,19 Z m 0,64 C 400,83 315,282 315,512 315,742 400,931 512,931 624,931 711,742 711,512 711,282 624,83 512,83 Z"
        id="path34-1-2"
-       />
+       style="fill:url(#linearGradient67-2)" />
   </g>
   <g
      id="orbit-nodes" />
