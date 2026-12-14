@@ -1,5 +1,7 @@
 # ktjs-oop-react
 
+<p align="center"><img src="docs/src/jsMain/resources/static/img/ktjs-oop-react-logo.svg" width="120" alt="ktjs-oop-react"></p>
+
 **简体中文** | English (TODO)
 
 把 [`oop-react`](https://github.com/shijianjs/oop-react) 的模型移植到 Kotlin/JS：**状态和行为待在一个普通类里**，
