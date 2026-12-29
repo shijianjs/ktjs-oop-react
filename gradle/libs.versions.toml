@@ -16,7 +16,7 @@ detekt = "2.0.0-alpha.8"
 maven-publish = "0.37.0"
 
 # JetBrains Kotlin/JS type wrappers.
-kotlin-wrappers = "2026.12.4"
+kotlin-wrappers = "2026.12.5"
 
 # The React/MUI wrappers carry the upstream npm version after the wrappers version:
 # {kotlin-wrappers}-{react} and {kotlin-wrappers}-{mui}.
