@@ -1,4 +1,5 @@
 ---
+slug: /intro
 sidebar_position: 1
 title: 简介
 ---
@@ -78,4 +79,4 @@ flowchart LR
 - 它不自带渲染模型。React 渲染注解方法返回的节点，本库只决定这些方法**什么时候**运行。
 - 它不隐藏 MobX。字段没重绘，通常就是 MobX 不认为它可观察 —— 这是第一个该查的地方，而且查得到。
 
-接下来：[快速开始](guide/getting-started.md) 接线处理器，[模型](guide/the-model.md) 说明「岛」到底是什么。
+接下来：[快速开始](getting-started.md) 接线处理器，[模型](the-model.md) 说明「岛」到底是什么。

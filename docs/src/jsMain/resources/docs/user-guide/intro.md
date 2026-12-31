@@ -1,4 +1,5 @@
 ---
+slug: /intro
 sidebar_position: 1
 title: Introduction
 ---
@@ -83,5 +84,5 @@ you would have written anyway: classes, fields, methods.
 - It does not hide MobX. A field that does not repaint is a field MobX does not consider observable —
   that is the first thing to check, and it is inspectable.
 
-Next: [Getting started](guide/getting-started.md) wires the processor in, and [The model](guide/the-model.md)
+Next: [Getting started](getting-started.md) wires the processor in, and [The model](the-model.md)
 explains what an island actually is.

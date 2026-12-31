@@ -190,7 +190,7 @@ subprojects {
             licenses {
                 license {
                     name.set("MIT License")
-                    url.set("https://github.com/shijianjs/ktjs-oop-react/blob/master/LICENSE")
+                    url.set("https://github.com/shijianjs/ktjs-oop-react/blob/main/LICENSE")
                 }
             }
 
