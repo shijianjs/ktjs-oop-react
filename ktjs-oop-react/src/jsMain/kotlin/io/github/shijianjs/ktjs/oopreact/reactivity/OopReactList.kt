@@ -5,6 +5,7 @@ import io.github.shijianjs.ktjs.oopreact.reactivity.mobx.ObservableArray
 import io.github.shijianjs.ktjs.oopreact.reactivity.mobx.isObservable
 import io.github.shijianjs.ktjs.oopreact.reactivity.mobx.observable
 import io.github.shijianjs.ktjs.oopreact.internal.castFrom
+import kotlin.js.unsafeCast
 
 /**
  * A mutable list whose changes are observable, so `items.add(todo)` re-renders the islands that read
@@ -57,16 +58,23 @@ class OopReactList<T : Any>(
 
     override fun get(index: Int): T {
         checkIndex(index)
-        return castFrom(items[index])
+        return castFrom(array()[index])
     }
 
     override fun set(index: Int, element: T): T {
         checkIndex(index)
         observe(element)
-        val previous: T = castFrom(items[index])
-        items[index] = element.asJsAny()
+        val previous: T = castFrom(array()[index])
+        array()[index] = element.asJsAny()
         return previous
     }
+
+    /**
+     * MobX's observable array is a real JS array; bracket access is the only way Kotlin/JS reaches its
+     * elements. `items[index]` on the external interface would be lowered to a `.get()` call, which a
+     * JS array does not have (`this.items.get is not a function` in the demo).
+     */
+    private fun array(): Array<JsAny?> = items.unsafeCast<Array<JsAny?>>()
 
     override fun add(index: Int, element: T) {
         observe(element)
